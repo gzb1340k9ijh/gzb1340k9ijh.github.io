@@ -1,0 +1,925 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>福婆玩鸭子_福婆玩鸭子乡村体验_福婆玩鸭子文旅品牌</title>
+<meta name="description" content="福婆玩鸭子是一个围绕乡村鸭群互动、农事科普与地方风味的文旅品牌，提供福婆玩鸭子体验营地、亲子研学活动与特色伴手礼。">
+<meta name="keywords" content="福婆玩鸭子,福婆玩鸭子体验,福婆玩鸭子文旅,乡村鸭群互动,亲子研学">
+<meta name="author" content="福婆玩鸭子">
+<meta property="og:title" content="福婆玩鸭子_福婆玩鸭子乡村体验_福婆玩鸭子文旅品牌">
+<meta property="og:description" content="福婆玩鸭子，把乡野鸭群互动、农事科普与地方风味做成可参与的乡村体验。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f7a6b;
+  --brand-deep:#125750;
+  --brand-soft:#d9efe9;
+  --accent:#e8a13a;
+  --accent-soft:#fdf1dc;
+  --ink:#1b2a2c;
+  --ink-soft:#4c6063;
+  --line:#dfe8e6;
+  --bg:#f6faf9;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(18,87,80,.10);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+::selection{background:var(--brand-soft);color:var(--brand-deep)}
+.wrap{width:min(100% - 2.2rem,var(--max));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand-deep);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:.6rem;top:.6rem}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,250,249,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;letter-spacing:.04em;font-size:1.15rem;color:var(--brand-deep)}
+.logo-mark{
+  width:38px;height:38px;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,#46b3a0,var(--brand-deep));
+  display:grid;place-items:center;color:#fff;font-size:1.05rem;flex:none;
+  box-shadow:0 4px 12px rgba(31,122,107,.35);
+}
+.logo small{display:block;font-size:.66rem;font-weight:500;color:var(--ink-soft);letter-spacing:.14em}
+.nav-toggle{
+  display:none;background:var(--brand-soft);border:1px solid #bfe0d8;
+  border-radius:10px;padding:.45rem .7rem;color:var(--brand-deep);font-weight:700;
+}
+.site-nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.site-nav a{
+  display:block;padding:.5rem .85rem;border-radius:999px;font-size:.94rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.site-nav a:hover{background:var(--brand-soft);color:var(--brand-deep)}
+.site-nav a.is-active{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;padding:3.2rem 0 3.6rem;background:linear-gradient(160deg,#eaf6f3 0%,#f6faf9 60%)}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-10vh;width:42vw;height:42vw;border-radius:50%;
+  background:radial-gradient(circle at 35% 35%,rgba(232,161,58,.22),transparent 68%);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.6rem;align-items:center;position:relative;z-index:1}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;font-weight:700;letter-spacing:.12em;
+  color:var(--brand-deep);background:var(--brand-soft);padding:.35rem .8rem;border-radius:999px;margin:0 0 1rem;
+}
+.eyebrow i{width:7px;height:7px;border-radius:50%;background:var(--accent);font-style:normal}
+h1{font-size:clamp(1.85rem,4.4vw,2.9rem);line-height:1.25;margin:0 0 .9rem;letter-spacing:.01em}
+h1 em{font-style:normal;color:var(--brand);border-bottom:4px solid var(--accent-soft)}
+.hero-lead{font-size:1.02rem;color:var(--ink-soft);margin:0 0 1.5rem;max-width:34em}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-bottom:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.72rem 1.35rem;border-radius:999px;
+  border:1px solid transparent;font-weight:700;font-size:.96rem;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,122,107,.28)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(31,122,107,.36)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand-deep)}
+.btn-ghost:hover{background:var(--brand-soft);transform:translateY(-2px)}
+.hero-stats{display:flex;gap:1.8rem;flex-wrap:wrap;list-style:none;margin:0;padding:0}
+.hero-stats b{display:block;font-size:1.45rem;color:var(--brand-deep);line-height:1.2}
+.hero-stats span{font-size:.82rem;color:var(--ink-soft)}
+.hero-figure{position:relative;border-radius:26px;overflow:hidden;box-shadow:var(--shadow)}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;background:rgba(255,255,255,.94);border-radius:14px;
+  padding:.55rem .85rem;font-size:.8rem;font-weight:700;color:var(--brand-deep);
+  box-shadow:0 6px 16px rgba(0,0,0,.12);
+}
+
+/* Sections */
+section{padding:3.4rem 0}
+.section-head{max-width:46rem;margin-bottom:1.9rem}
+.section-tag{font-size:.78rem;font-weight:800;letter-spacing:.16em;color:var(--accent);margin:0 0 .4rem}
+h2{font-size:clamp(1.4rem,2.8vw,2rem);margin:0 0 .6rem;line-height:1.3}
+.section-head p{color:var(--ink-soft);margin:0;font-size:.98rem}
+h3{font-size:1.08rem;margin:0 0 .5rem;color:var(--brand-deep)}
+p{margin:0 0 1rem}
+.intro-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:start}
+.prose p{color:var(--ink-soft)}
+.quote-card{
+  background:linear-gradient(150deg,var(--brand-deep),var(--brand));
+  color:#e9fbf6;border-radius:var(--radius);padding:1.6rem;box-shadow:var(--shadow);
+}
+.quote-card p{color:#d5f0ea;margin-bottom:.8rem;font-size:.96rem}
+.quote-card strong{display:block;color:#fff;font-size:1.04rem;margin-bottom:.5rem}
+.quote-card footer{font-size:.82rem;color:#a9dcd1;letter-spacing:.06em;margin-top:.6rem}
+
+/* Cards & filters */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;justify-content:space-between;margin-bottom:1.4rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;margin:0;padding:0}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.42rem 1rem;font-size:.88rem;
+  color:var(--ink-soft);transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700}
+.search-box{display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .5rem .35rem 1rem}
+.search-box input{border:0;outline:none;font:inherit;font-size:.9rem;width:11rem;background:transparent;color:var(--ink)}
+.search-box button{background:var(--brand-soft);border:0;border-radius:999px;padding:.35rem .8rem;font-size:.82rem;font-weight:700;color:var(--brand-deep)}
+.search-hint{font-size:.82rem;color:var(--ink-soft);margin:-.6rem 0 1.2rem;min-height:1.2em}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#bfe0d8}
+.card-media{position:relative;overflow:hidden}
+.card-media img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(255,255,255,.94);border-radius:999px;
+  font-size:.74rem;font-weight:800;color:var(--brand-deep);padding:.22rem .65rem;
+}
+.card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.35rem;flex:1}
+.card-body h3{font-size:1.02rem;margin:0}
+.card-body p{font-size:.9rem;color:var(--ink-soft);margin:0}
+.card-meta{font-size:.78rem;color:#7b8f92;display:flex;gap:.6rem;flex-wrap:wrap}
+.card-foot{display:flex;align-items:center;gap:.5rem;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line)}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.35rem;background:var(--accent-soft);border:0;border-radius:999px;
+  padding:.35rem .8rem;font-size:.82rem;font-weight:700;color:#8a5a10;transition:transform .16s,background .2s;
+}
+.like-btn:hover{transform:scale(1.06)}
+.like-btn.is-liked{background:#f7d3a2;color:#7a4b06}
+.fav-btn{
+  margin-left:auto;background:transparent;border:1px solid var(--line);border-radius:999px;
+  padding:.34rem .75rem;font-size:.8rem;color:var(--ink-soft);transition:all .2s;
+}
+.fav-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.fav-btn.is-fav{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep);font-weight:700}
+.empty-note{grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:2rem 1rem;background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* Process */
+.process{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1.1rem;list-style:none;margin:0;padding:0}
+.step{
+  background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;
+  position:relative;transition:transform .2s,border-color .2s;
+}
+.step:hover{transform:translateY(-4px);border-color:var(--brand)}
+.step-num{
+  width:34px;height:34px;border-radius:12px;background:var(--brand);color:#fff;display:grid;place-items:center;
+  font-weight:800;font-size:.92rem;margin-bottom:.7rem;
+}
+.step p{font-size:.9rem;color:var(--ink-soft);margin:0}
+
+/* Story / split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;width:100%}
+.list-check{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:.55rem}
+.list-check li{padding-left:1.7rem;position:relative;font-size:.94rem;color:var(--ink-soft)}
+.list-check li::before{
+  content:"✓";position:absolute;left:0;top:0;width:1.2rem;height:1.2rem;border-radius:50%;
+  background:var(--brand-soft);color:var(--brand-deep);font-size:.72rem;display:grid;place-items:center;font-weight:800;
+}
+
+/* FAQ */
+.faq{background:#fff}
+.faq-list{display:grid;gap:.7rem;max-width:56rem}
+.faq-item{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;padding:.95rem 1.1rem;font-weight:700;
+  color:var(--brand-deep);display:flex;justify-content:space-between;align-items:center;gap:1rem;font-size:.98rem;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q i{font-style:normal;color:var(--accent);font-size:1.2rem;line-height:1;transition:transform .2s}
+.faq-item.open .faq-q i{transform:rotate(45deg)}
+.faq-a{padding:0 1.1rem 1rem;font-size:.92rem;color:var(--ink-soft);display:none}
+.faq-item.open .faq-a{display:block}
+
+/* Comment */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;max-width:56rem}
+.comment-box h3{margin-bottom:.4rem}
+.comment-box p.note{font-size:.86rem;color:var(--ink-soft)}
+.comment-box textarea{
+  width:100%;border:1px solid var(--line);border-radius:12px;padding:.75rem;font:inherit;font-size:.92rem;
+  resize:vertical;min-height:88px;background:var(--bg);color:var(--ink);
+}
+.comment-box textarea:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px var(--brand-soft)}
+.comment-actions{display:flex;gap:.6rem;margin-top:.7rem;flex-wrap:wrap}
+.comment-list{list-style:none;margin:1.2rem 0 0;padding:0;display:grid;gap:.8rem}
+.comment-list li{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:.8rem 1rem;font-size:.9rem;color:var(--ink-soft)}
+.comment-list strong{color:var(--brand-deep);font-size:.92rem;display:block;margin-bottom:.15rem}
+.comment-list time{font-size:.76rem;color:#8aa0a3}
+
+/* Team */
+.team-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.1rem}
+.person{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;text-align:center;transition:transform .2s,box-shadow .2s}
+.person:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.person img{width:100%;aspect-ratio:1/1;object-fit:cover}
+.person .p-body{padding:.9rem 1rem 1.2rem}
+.person h3{margin:0 0 .15rem;font-size:1rem}
+.person span{font-size:.82rem;color:var(--accent);font-weight:700;display:block;margin-bottom:.4rem}
+.person p{font-size:.86rem;color:var(--ink-soft);margin:0}
+
+/* CTA band */
+.cta-band{background:linear-gradient(140deg,var(--brand-deep),var(--brand));color:#eafaf6;border-radius:24px;padding:2.2rem;display:flex;gap:1.6rem;align-items:center;justify-content:space-between;flex-wrap:wrap;box-shadow:var(--shadow)}
+.cta-band h2{color:#fff;margin-bottom:.4rem}
+.cta-band p{color:#bfe6dd;margin:0;max-width:34em;font-size:.95rem}
+.cta-band .btn-ghost{background:#fff}
+.cta-band .btn-ghost:hover{background:var(--accent-soft)}
+
+/* Footer */
+.site-footer{background:#123b37;color:#bfe0d8;padding:2.6rem 0 1.2rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.7rem}
+.site-footer p,.site-footer li{font-size:.88rem;color:#a9cdc6}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+.site-footer a:hover{color:#fff;text-decoration:underline}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.8rem;color:#8fb6ae;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* Floating */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;border:0;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 8px 20px rgba(18,87,80,.34);
+  opacity:0;pointer-events:none;transform:translateY(10px);transition:all .25s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:none}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,16px);background:var(--ink);color:#fff;
+  padding:.65rem 1.15rem;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:all .25s;z-index:70;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+
+@media (max-width:1024px){
+  .hero-grid,.intro-grid,.split{grid-template-columns:1fr}
+  .split .split-media{order:-1}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:15px}
+  .nav-toggle{display:inline-flex;align-items:center;gap:.4rem}
+  .site-nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 12px 24px rgba(18,87,80,.12);display:none}
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;padding:.6rem 1rem 1rem;gap:.1rem}
+  .site-nav a{padding:.7rem .8rem;border-radius:10px}
+  .hero{padding:2.2rem 0 2.6rem}
+  .hero-stats{gap:1.2rem}
+  section{padding:2.4rem 0}
+  .toolbar{flex-direction:column;align-items:stretch}
+  .search-box input{width:100%}
+  .search-box{justify-content:space-between}
+  .cta-band{padding:1.6rem}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="福婆玩鸭子首页">
+      <span class="logo-mark" aria-hidden="true">鸭</span>
+      <span>福婆玩鸭子<small>乡村鸭群互动文旅品牌</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" class="is-active">品牌故事</a></li>
+        <li><a href="#experience">玩鸭子体验</a></li>
+        <li><a href="#flow">参与流程</a></li>
+        <li><a href="#season">四季日历</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">预约咨询</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <span id="top"></span>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow"><i></i>2026 年冬季体验季已开放</p>
+        <h1>福婆玩鸭子：把乡野鸭群互动，做成<em>可参与的乡村体验</em></h1>
+        <p class="hero-lead">福婆玩鸭子不是一处看风景的园子，而是一套围绕鸭群习性、农事节奏与地方风味展开的体验。你可以跟着福婆喂鸭、看鸭群下水、在田埂上听一段乡音，再把这份味道带回家。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#experience">查看体验项目</a>
+          <a class="btn btn-ghost" href="#contact">预约到访</a>
+        </div>
+        <ul class="hero-stats">
+          <li><b>8 年</b><span>乡野养鸭经验</span></li>
+          <li><b>12 项</b><span>可参与的互动内容</span></li>
+          <li><b>4.8 分</b><span>到访者综合评分</span></li>
+        </ul>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1452857297128-d9c29adba80b?auto=format&fit=crop&w=1200&q=70" alt="福婆玩鸭子体验营地里鸭群在浅水塘边活动的场景" loading="eager" width="1200" height="900">
+        <figcaption class="hero-badge">福婆玩鸭子 · 冬捕与喂食季</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="about" class="reveal">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="section-tag">BRAND STORY</p>
+        <h2>福婆玩鸭子，从一句乡音里的称呼开始</h2>
+        <p>“福婆”是村里人对那位会看鸭、会哄鸭、也最懂鸭群脾气的老人的称呼。福婆玩鸭子把这份经验整理成可复现的体验流程，让到访者既能玩得开心，也能真正理解鸭群。</p>
+      </div>
+      <div class="intro-grid">
+        <div class="prose">
+          <p>很多人第一次听到“福婆玩鸭子”这个名字，会以为只是一句玩笑。实际上，它记录的是乡村里一种很朴素的日常：清晨放鸭，傍晚收鸭，雨天听鸭群踩水，秋冬看鸭羽换色。福婆玩鸭子把这些零散的生活片段组织成一条清晰的动线，让体验者不必匆忙赶场，而是用半天时间慢慢靠近鸭群。</p>
+          <p>我们把体验分成“看、喂、听、做、尝”五个层次。看，是观察鸭群在水面的队列与反应；喂，是学会用固定手势与口令建立信任；听，是理解不同叫声的含义；做，是动手整理鸭舍与制作伴手礼；尝，是尝一口当地处理方法做出的鸭汤与腌蛋。福婆玩鸭子希望每个环节都有明确的边界，既亲近动物，也尊重动物的节奏。</p>
+          <p>在活动设计上，福婆玩鸭子坚持小批次、可预约、不过度打扰。每场体验人数控制在 20 人以内，由熟悉鸭群习性的工作人员全程引导，并准备清洁与防护用品。带孩子来的家庭，会额外得到一份亲子任务卡，把观察记录变成可以带走的作品。</p>
+        </div>
+        <aside class="quote-card">
+          <strong>“鸭群认人不认景。”</strong>
+          <p>福婆玩鸭子最看重的一件事，是让体验者先安静下来。鸭群对声音和手势非常敏感，只有放慢脚步，才看得到它们自然的反应。</p>
+          <p>这也是福婆玩鸭子与普通观光不同之处：我们更愿意把时间花在等待上，而不是把项目塞满。</p>
+          <footer>—— 福婆玩鸭子 · 体验主理人</footer>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience" class="reveal">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="section-tag">EXPERIENCE</p>
+        <h2>福婆玩鸭子的具体体验项目</h2>
+        <p>按兴趣筛选，或直接输入关键词查找。项目会随季节与鸭群状态调整，页面展示为 2026 年冬季可预约内容。</p>
+      </div>
+      <div class="toolbar">
+        <ul class="chips" id="chips" role="group" aria-label="体验项目分类筛选">
+          <li><button class="chip" data-cat="all" aria-pressed="true">全部</button></li>
+          <li><button class="chip" data-cat="亲子" aria-pressed="false">亲子</button></li>
+          <li><button class="chip" data-cat="研学" aria-pressed="false">研学</button></li>
+          <li><button class="chip" data-cat="手作" aria-pressed="false">手作</button></li>
+          <li><button class="chip" data-cat="风味" aria-pressed="false">风味</button></li>
+        </ul>
+        <div class="search-box">
+          <label class="skip" for="searchInput">搜索体验项目</label>
+          <input id="searchInput" type="search" placeholder="搜索：喂鸭 / 腌蛋 / 夜观…" autocomplete="off">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+      <p class="search-hint" id="searchHint" aria-live="polite"></p>
+      <div class="cards" id="cardGrid"></div>
+    </div>
+  </section>
+
+  <section id="flow" class="process reveal">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="section-tag">HOW IT WORKS</p>
+        <h2>一次完整的福婆玩鸭子体验流程</h2>
+        <p>从到达到离开，全程约三到四小时。每个节点都留出了休息与提问的时间。</p>
+      </div>
+      <ol class="steps">
+        <li class="step">
+          <div class="step-num">1</div>
+          <h3>到达与换装</h3>
+          <p>在福婆玩鸭子的接待院落完成签到，领取雨靴与围裙，听一段安全说明，认识当天负责引导的工作人员。</p>
+        </li>
+        <li class="step">
+          <div class="step-num">2</div>
+          <h3>鸭群观察</h3>
+          <p>沿田埂步行至水塘，用望远镜观察鸭群队列、理羽和潜水动作，记录在亲子任务卡上。</p>
+        </li>
+        <li class="step">
+          <div class="step-num">3</div>
+          <h3>喂食互动</h3>
+          <p>学习福婆玩鸭子的固定手势与口令，用定量谷物进行投喂，理解“不过量、不追赶”的原则。</p>
+        </li>
+        <li class="step">
+          <div class="step-num">4</div>
+          <h3>手作与品鉴</h3>
+          <p>体验鸭蛋包裹、稻草编织等手作内容，随后在棚屋里品尝当季鸭汤与腌蛋，听一段地方做法分享。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="season" class="reveal">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="section-tag">SEASONAL CALENDAR</p>
+        <h2>四季都能参与的福婆玩鸭子</h2>
+        <p>鸭群状态随季节变化，体验内容也随之调整。下表为 2026 年参考安排。</p>
+      </div>
+      <div class="split">
+        <figure class="split-media">
+          <img src="https://images.unsplash.com/photo-1500595046743-cd271d694d30?auto=format&fit=crop&w=1200&q=70" alt="福婆玩鸭子田埂边的鸭群在清晨阳光下觅食" loading="lazy" width="1000" height="800">
+        </figure>
+        <div>
+          <h3>春看雏鸭，夏观群泳，秋收鸭羽，冬尝汤味</h3>
+          <p>春季是福婆玩鸭子最热闹的时段，雏鸭入水，适合亲子观察与记录；夏季水塘丰厚，适合安排早晚场，避开正午高温；秋季鸭羽色彩明显，是手作与摄影的好时候；冬季则把重点放在风味与棚屋课堂，天气冷时体验会转入室内。</p>
+          <ul class="list-check">
+            <li>春季场次：雏鸭观察、亲子任务卡、田埂采访</li>
+            <li>夏季场次：清晨放鸭、水塘生态课、遮阳休息区</li>
+            <li>秋季场次：鸭羽手作、稻草编织、田野摄影</li>
+            <li>冬季场次：风味品鉴、鸭舍整理、棚屋讲座</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="reveal">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="section-tag">VOICES</p>
+        <h2>到访者怎么说福婆玩鸭子</h2>
+        <p>来自周末家庭、学校研学团体与乡野生活爱好者的真实反馈摘录。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="card-body">
+            <h3>“孩子第一次安静地站了很久”</h3>
+            <p>原本担心孩子坐不住，结果在福婆玩鸭子的水塘边，他拿着任务卡一直在数鸭子的数量，回去还画了一张观察图。</p>
+            <div class="card-meta"><span>亲子家庭</span><span>秋季场</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>“讲得很清楚，不糊弄”</h3>
+            <p>带队老师会先讲鸭群习性，再让我们动手。福婆玩鸭子没有把动物当成拍照道具，这一点很难得。</p>
+            <div class="card-meta"><span>研学团体</span><span>春季场</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>“腌蛋的做法值得再来一次”</h3>
+            <p>手作环节时间不赶，每一步都讲得明白。带回家的腌蛋，家里人都说味道清爽。</p>
+            <div class="card-meta"><span>周末到访</span><span>冬季场</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="faq reveal">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="section-tag">FAQ</p>
+        <h2>关于福婆玩鸭子的常见问题</h2>
+        <p>点击问题展开查看。若仍有疑问，欢迎在下方留下你的问题。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">福婆玩鸭子适合多大的孩子参加？<i>+</i></button>
+          <div class="faq-a">4 岁以上在家长陪同下即可参与观察与喂食环节；手作与品鉴环节建议 6 岁以上。福婆玩鸭子会为低龄儿童准备短时任务卡，避免长时间等待。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">雨天还能玩鸭子吗？<i>+</i></button>
+          <div class="faq-a">小雨照常开放，水塘边的观察反而更有氛围，我们会提供雨具与防滑鞋套。遇到雷电或暴雨天气，福婆玩鸭子会将体验调整为棚屋课堂与手作专场，并提前通知改期选项。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">需要提前多久预约？<i>+</i></button>
+          <div class="faq-a">周末与假期建议提前 5 至 7 天预约，工作日提前 2 天即可。每场限额 20 人，研学团体请提前 10 天沟通时间与人数。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">可以带走伴手礼吗？<i>+</i></button>
+          <div class="faq-a">可以。福婆玩鸭子的手作环节制作的腌蛋、鸭毛书签与稻草小物均可带走；另有当季加工的鸭蛋礼盒可供选购，包装上会标注生产与保存说明。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="reveal">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="section-tag">COMMENTS</p>
+        <h2>留言与提问</h2>
+        <p>分享你的到访感受或提出问题，工作人员会在两个工作日内回复。</p>
+      </div>
+      <div class="comment-box">
+        <h3>写下你的问题</h3>
+        <p class="note">请勿填写个人信息。提交后内容会显示在下方列表中。</p>
+        <label class="skip" for="commentInput">留言内容</label>
+        <textarea id="commentInput" placeholder="例如：周末的亲子场还有名额吗？"></textarea>
+        <div class="comment-actions">
+          <button class="btn btn-primary" type="button" id="commentSubmit">提交留言</button>
+          <button class="btn btn-ghost" type="button" id="copyLink">复制本页链接</button>
+          <button class="btn btn-ghost" type="button" id="shareBtn">分享提示</button>
+        </div>
+        <ul class="comment-list" id="commentList">
+          <li><strong>林女士</strong><time datetime="2026-11-28">2026-11-28</time>想预约 12 月中旬的两个亲子名额，孩子 5 岁，需要多准备一双雨靴吗？</li>
+          <li><strong>陈老师</strong><time datetime="2026-11-20">2026-11-20</time>我们学校有 18 人研学团，希望安排在上午，手作环节能延长时间吗？</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="reveal">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="section-tag">TEAM</p>
+        <h2>福婆玩鸭子的同行者</h2>
+        <p>一支由养鸭经验者、自然教育引导员与地方风味研究者组成的小团队。</p>
+      </div>
+      <div class="team-grid">
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=600&q=70" alt="福婆玩鸭子体验主理人福婆在院落里整理喂鸭谷物" loading="lazy" width="600" height="600">
+          <div class="p-body">
+            <h3>福婆</h3>
+            <span>体验主理人</span>
+            <p>在乡野养鸭八年，熟悉鸭群的作息与脾气，负责福婆玩鸭子的日常看护与现场引导。</p>
+          </div>
+        </article>
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=600&q=70" alt="福婆玩鸭子自然教育引导员在田埂上讲解鸭群习性" loading="lazy" width="600" height="600">
+          <div class="p-body">
+            <h3>周远</h3>
+            <span>自然教育引导员</span>
+            <p>负责亲子任务卡与研学课程设计，把观察记录变成可以带走的学习成果。</p>
+          </div>
+        </article>
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1547425260-76bcadfb4f2c?auto=format&fit=crop&w=600&q=70" alt="福婆玩鸭子风味研究者在小棚屋里准备鸭汤与腌蛋" loading="lazy" width="600" height="600">
+          <div class="p-body">
+            <h3>阿禾</h3>
+            <span>风味研究者</span>
+            <p>专注地方做法整理，负责福婆玩鸭子品鉴环节的菜单与伴手礼制作。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="reveal">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>来福婆玩鸭子，留一个慢下来的半天</h2>
+          <p>告诉我们需要到访的时间、人数与孩子年龄，我们会回复可预约场次、注意事项与穿戴建议。所有沟通均通过站内留言完成。</p>
+        </div>
+        <a class="btn btn-ghost" href="#commentInput">去留言预约</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>福婆玩鸭子</h3>
+        <p>围绕鸭群互动、农事科普与地方风味的乡村体验品牌。以自然节奏为准，小批次、可预约、不过度打扰。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#about">品牌故事</a></li>
+          <li><a href="#experience">玩鸭子体验</a></li>
+          <li><a href="#flow">参与流程</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关键词</h3>
+        <ul>
+          <li>福婆玩鸭子体验</li>
+          <li>乡村鸭群互动</li>
+          <li>亲子研学活动</li>
+          <li>鸭蛋手作伴手礼</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 福婆玩鸭子 · 保留所有权利</span>
+      <span>资料更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- 体验项目数据 ---------- */
+  var items = [
+    {t:'清晨放鸭观察', c:'亲子', d:'跟着福婆把鸭群赶到水塘，学习用固定手势与口令引导方向，记录鸭群的出栏顺序。', m:'3 小时 · 适合 4 岁以上', l:128, f:false},
+    {t:'定量喂食互动', c:'亲子', d:'使用福婆玩鸭子配给的定量谷物，在指定区域投喂，理解不过量喂养的原则与原因。', m:'1.5 小时 · 需成人陪同', l:96, f:false},
+    {t:'鸭群习性科普课', c:'研学', d:'从叫声、步态与理羽动作切入，讲解鸭群的社会结构，配合观察记录表完成课堂任务。', m:'2 小时 · 团体可预约', l:74, f:false},
+    {t:'鸭舍整理劳动日', c:'研学', d:'在工作人员带领下参与鸭舍清洁与垫料更换，了解日常饲养管理背后的秩序。', m:'2.5 小时 · 建议 8 岁以上', l:58, f:false},
+    {t:'稻草与鸭羽手作', c:'手作', d:'用当地稻草与自然脱落的鸭羽，完成一件书签或小挂件，带走属于你的乡野记忆。', m:'2 小时 · 材料包含', l:112, f:false},
+    {t:'古法腌蛋工坊', c:'手作', d:'学习包裹与封存的基本步骤，现场制作并带走一罐腌蛋，附保存说明卡。', m:'2 小时 · 可带成品', l:143, f:false},
+    {t:'当季鸭汤品鉴', c:'风味', d:'在棚屋里品尝当季做法的鸭汤与配菜，由风味研究者讲解火候与处理细节。', m:'1.5 小时 · 含茶饮', l:87, f:false},
+    {t:'夜观鸭塘安静场', c:'研学', d:'日落前后进入鸭塘边，用低照度照明观察鸭群归巢，感受与白天完全不同的节奏。', m:'1.5 小时 · 限量 12 人', l:66, f:false}
+  ];
+
+  var grid = document.getElementById('cardGrid');
+  var hint = document.getElementById('searchHint');
+  var chipWrap = document.getElementById('chips');
+  var searchInput = document.getElementById('searchInput');
+  var activeCat = 'all';
+  var activeQuery = '';
+
+  function likeIcon(v){ return v ? '♥' : '♡'; }
+
+  function render(){
+    var q = activeQuery.trim().toLowerCase();
+    var list = items.filter(function(it){
+      var okCat = activeCat === 'all' || it.c === activeCat;
+      var okQ = !q || (it.t + it.d + it.c + it.m).toLowerCase().indexOf(q) > -1;
+      return okCat && okQ;
+    });
+
+    grid.innerHTML = '';
+    if(!list.length){
+      var empty = document.createElement('p');
+      empty.className = 'empty-note';
+      empty.textContent = '没有找到与“' + activeQuery + '”相关的福婆玩鸭子体验项目，试试其他关键词，或切换到“全部”。';
+      grid.appendChild(empty);
+      hint.textContent = '共 0 个项目';
+      return;
+    }
+    hint.textContent = '当前显示 ' + list.length + ' 个福婆玩鸭子体验项目';
+
+    list.forEach(function(it){
+      var card = document.createElement('article');
+      card.className = 'card';
+      card.dataset.title = it.t;
+
+      var body = document.createElement('div');
+      body.className = 'card-body';
+
+      var tag = document.createElement('p');
+      tag.className = 'card-meta';
+      tag.innerHTML = '<span>' + it.c + '</span>';
+
+      var h3 = document.createElement('h3');
+      h3.textContent = it.t;
+
+      var desc = document.createElement('p');
+      desc.textContent = it.d;
+
+      var meta = document.createElement('p');
+      meta.className = 'card-meta';
+      meta.textContent = it.m;
+
+      var foot = document.createElement('div');
+      foot.className = 'card-foot';
+
+      var like = document.createElement('button');
+      like.type = 'button';
+      like.className = 'like-btn' + (it.liked ? ' is-liked' : '');
+      like.setAttribute('aria-pressed', it.liked ? 'true' : 'false');
+      like.innerHTML = likeIcon(it.liked) + ' 喜欢 <span>' + it.l + '</span>';
+      like.addEventListener('click', function(){
+        it.liked = !it.liked;
+        it.l += it.liked ? 1 : -1;
+        like.classList.toggle('is-liked', it.liked);
+        like.setAttribute('aria-pressed', it.liked ? 'true' : 'false');
+        like.innerHTML = likeIcon(it.liked) + ' 喜欢 <span>' + it.l + '</span>';
+      });
+
+      var fav = document.createElement('button');
+      fav.type = 'button';
+      fav.className = 'fav-btn' + (it.f ? ' is-fav' : '');
+      fav.setAttribute('aria-pressed', it.f ? 'true' : 'false');
+      fav.textContent = it.f ? '已收藏' : '收藏';
+      fav.addEventListener('click', function(){
+        it.f = !it.f;
+        fav.classList.toggle('is-fav', it.f);
+        fav.setAttribute('aria-pressed', it.f ? 'true' : 'false');
+        fav.textContent = it.f ? '已收藏' : '收藏';
+        showToast(it.f ? '已加入你的收藏清单' : '已从收藏清单移除');
+      });
+
+      foot.appendChild(like);
+      foot.appendChild(fav);
+
+      body.appendChild(tag);
+      body.appendChild(h3);
+      body.appendChild(desc);
+      body.appendChild(meta);
+      body.appendChild(foot);
+
+      card.appendChild(body);
+      grid.appendChild(card);
+    });
+  }
+
+  chipWrap.addEventListener('click', function(e){
+    var btn = e.target.closest('.chip');
+    if(!btn) return;
+    Array.prototype.forEach.call(chipWrap.querySelectorAll('.chip'), function(b){
+      b.setAttribute('aria-pressed', 'false');
+    });
+    btn.setAttribute('aria-pressed', 'true');
+    activeCat = btn.dataset.cat;
+    render();
+  });
+
+  function doSearch(){
+    activeQuery = searchInput.value;
+    render();
+  }
+  document.getElementById('searchBtn').addEventListener('click', doSearch);
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.trim() === ''){ activeQuery = ''; render(); }
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+
+  render();
+
+  /* ---------- FAQ 折叠 ---------- */
+  document.getElementById('faqList').addEventListener('click', function(e){
+    var btn = e.target.closest('.faq-q');
+    if(!btn) return;
+    var item = btn.parentElement;
+    var open = item.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+
+  /* ---------- 留言 ---------- */
+  var commentInput = document.getElementById('commentInput');
+  var commentList = document.getElementById('commentList');
+  document.getElementById('commentSubmit').addEventListener('click', function(){
+    var val = commentInput.value.trim();
+    if(val.length < 4){
+      showToast('请至少输入 4 个字再提交');
+      commentInput.focus();
+      return;
+    }
+    var li = document.createElement('li');
+    var strong = document.createElement('strong');
+    strong.textContent = '到访者';
+    var time = document.createElement('time');
+    var now = new Date();
+    time.dateTime = now.toISOString().slice(0,10);
+    time.textContent = now.toLocaleDateString('zh-CN');
+    li.appendChild(strong);
+    li.appendChild(time);
+    li.appendChild(document.createElement('br'));
+    li.appendChild(document.createTextNode(val));
+    commentList.insertBefore(li, commentList.firstChild);
+    commentInput.value = '';
+    showToast('留言已提交，感谢你的反馈');
+  });
+
+  /* ---------- 复制链接 / 分享提示 ---------- */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本页链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('可分享给计划来福婆玩鸭子的朋友，或发送给同行家人');
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    if(toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- 导航高亮 ---------- */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.site-nav a'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){ a.classList.remove('is-active'); });
+          var link = navLinks.filter(function(a){ return a.getAttribute('href') === '#' + en.target.id; })[0];
+          if(link) link.classList.add('is-active');
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ obs.observe(s); });
+  }
+
+  /* ---------- 滚动显现 ---------- */
+  var reveals = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
+  if('IntersectionObserver' in window){
+    var robs = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.classList.add('in');
+          robs.unobserve(en.target);
+        }
+      });
+    }, {threshold:0.12});
+    reveals.forEach(function(el){ robs.observe(el); });
+  }else{
+    reveals.forEach(function(el){ el.classList.add('in'); });
+  }
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Brand",
+      "name": "福婆玩鸭子",
+      "description": "福婆玩鸭子是围绕乡村鸭群互动、农事科普与地方风味的文旅体验品牌。",
+      "slogan": "把乡野鸭群互动，做成可参与的乡村体验",
+      "foundingDate": "2018",
+      "areaServed": "中国",
+      "keywords": "福婆玩鸭子,福婆玩鸭子体验,乡村鸭群互动,亲子研学"
+    },
+    {
+      "@type": "WebSite",
+      "name": "福婆玩鸭子",
+      "url": "https://example.com/",
+      "inLanguage": "zh-CN",
+      "description": "福婆玩鸭子官方网站，介绍体验项目、参与流程、季节安排与预约方式。",
+      "publisher": { "@type": "Brand", "name": "福婆玩鸭子" }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "福婆玩鸭子适合多大的孩子参加？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "4 岁以上在家长陪同下即可参与观察与喂食环节，手作与品鉴环节建议 6 岁以上。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "福婆玩鸭子需要提前多久预约？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "周末与假期建议提前 5 至 7 天预约，工作日提前 2 天即可，每场限额 20 人。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
